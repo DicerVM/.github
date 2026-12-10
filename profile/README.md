@@ -2,7 +2,7 @@
 
 # DicerVM
 
-DicerVM is an open-source microVM manager for Linux, written in Rust. It runs Firecracker VMs with root disks from container images on containerd's devmapper snapshotter, and serves a REST API that the SlicerVM Go and TypeScript SDKs work with unchanged. It also includes an egress proxy that keeps credentials on the host, and launchers that run coding agents in a VM.
+DicerVM is an open-source replacement for the SlicerVM daemon, written in Rust. It serves the same REST API, so the SlicerVM Go and TypeScript SDKs work with it unchanged. VMs run on Firecracker, with root disks from container images on containerd's devmapper snapshotter. It also includes an egress proxy that keeps credentials on the host, and launchers that run coding agents in a VM.
 
 Documentation is at [dicervm.github.io](https://dicervm.github.io).
 
